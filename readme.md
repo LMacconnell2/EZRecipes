@@ -10,8 +10,8 @@ This project is a recipe website which accomplishes the following:
 - dynamically update HTML by using the methods found in the aforementioned Recipe class and data retrived from URL or search parameters.
 - take user input to update HTML content. (Search Page)
 
-Demonstration of the project and further explanation: 
-Code Repository: 
+Demonstration of the project and further explanation: https://drive.google.com/file/d/1j6rXWvoRiFOaaWgqEyO_x860pzvKtCAF/view?usp=sharing
+Code Repository: https://github.com/LMacconnell2/EZRecipes
 
 # Development Environment
 
